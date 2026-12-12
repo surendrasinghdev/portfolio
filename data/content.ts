@@ -11,18 +11,18 @@
 export const site = {
   name: "Surendra Singh",
   initials: "SS",
-  role: "Web Developer & SEO",
+  role: "Web & Growth Developer",
   // Full site address (no trailing slash). Used for SEO canonical, sitemap & Open Graph.
   // The deploy script sets the right one per build (GitHub Pages / Hostinger).
   // TODO: put your Hostinger domain here once it's live.
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://your-domain.com",
   // Google tag (Google Analytics 4). Leave empty to turn analytics off.
   googleTagId: "GTM-5D6J6ZTT",
-  title: "Surendra Singh - Web Developer (WordPress, Next.js) & SEO",
+  title: "Surendra Singh - Web & Growth Developer | Websites, SEO, Ads & Automation",
   description:
-    "I build fast websites that rank on Google. Custom WordPress & Next.js development, speed optimization, and technical, on-page & local SEO.",
-  locale: "en_IN",
-  // Location shown in schema (optional). Example: "Jaipur, India"
+    "Hire one remote developer for your website, SEO and local ranking, Google & Meta ads, WhatsApp automation, social media and tracking. Open to full-time remote roles and freelance work.",
+  locale: "en_US",
+  // Location shown in schema (optional).
   location: "Delhi, India",
 };
 
@@ -33,7 +33,7 @@ export const links = {
   email: "surendrasinghdev383@gmail.com",
   // WhatsApp: country code + number, digits only (no +, spaces or dashes)
   whatsapp: "918474939531",
-  whatsappMessage: "Hi Surendra, I saw your portfolio and would like to discuss a website.",
+  whatsappMessage: "Hi Surendra, I saw your portfolio and would like to talk about working together.",
   linkedin: "https://www.linkedin.com/in/[your-handle]",
   github: "https://github.com/surendrasinghdev",
   calendly: "https://calendly.com/[your-handle]",
@@ -41,45 +41,38 @@ export const links = {
 };
 
 /* ------------------------------------------------------------------ */
-/* Navbar                                                              */
+/* Navbar (the last item is shown as the highlighted button)           */
 /* ------------------------------------------------------------------ */
 export const nav = [
-  { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
+  { label: "Process", href: "#process" },
   { label: "Work", href: "#work" },
-  { label: "Experience", href: "#experience" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "#about" },
+  { label: "Hire me", href: "#hire" },
 ];
 
 /* ------------------------------------------------------------------ */
 /* Hero                                                                */
 /* ------------------------------------------------------------------ */
 export const hero = {
-  eyebrow: "Hi, I'm Surendra Singh · Web Developer & SEO",
-  headline: "I build fast websites",
-  headlineAccent: "that rank on Google.",
+  availability: "Open to remote full-time & freelance work",
+  eyebrow: "Hi, I'm Surendra · Web & Growth Developer",
+  headline: "The one technical hire",
+  headlineAccent: "your business needs.",
   subtext:
-    "WordPress and Next.js sites that load in a blink, and the SEO to put them where your customers are searching.",
-  primaryCta: "Download Resume",
-  secondaryCta: "Work with me",
-  techLine: ["WordPress", "Next.js", "SEO"],
-};
-
-/* ------------------------------------------------------------------ */
-/* About                                                               */
-/* ------------------------------------------------------------------ */
-export const about = {
-  eyebrow: "About",
-  title: "Developer brain, marketer’s eye.",
-  intro: [
-    "I’m Surendra, a web developer who builds with WordPress and Next.js and thinks about SEO from the very first line of code.",
-    "Most sites look fine but load slowly and stay invisible on Google. I fix both: clean, fast builds plus the technical and on-page SEO that helps them get found.",
-    "I’m based in Delhi, India. Outside work I enjoy playing games and spending time with my dog, and right now I’m learning agentic AI and video editing with Claude.",
-  ],
-  stats: [
-    { value: "4+", label: "Years of experience" },
-    { value: "130+", label: "Websites delivered" },
-    { value: "20+", label: "Happy clients" },
+    "I build your website, get it ranking on Google, run your ads and automate your follow-ups, so you don't need four different freelancers.",
+  primaryCta: "Hire me",
+  primaryHref: "#hire",
+  secondaryCta: "View resume",
+  // Scrolling strip under the buttons
+  marquee: [
+    "Website design & build",
+    "SEO & local ranking",
+    "Google & Meta ads",
+    "WhatsApp automation",
+    "Social media",
+    "Tracking & analytics",
+    "AI with Claude",
   ],
 };
 
@@ -113,35 +106,98 @@ export const video = {
 };
 
 /* ------------------------------------------------------------------ */
-/* Services                                                            */
+/* Services: six parts of one system                                   */
+/* `visual` picks the animated scene: website | seo | ads |            */
+/* automation | social | analytics                                     */
 /* ------------------------------------------------------------------ */
 export const services = {
-  eyebrow: "Services",
-  title: "Two things, done properly.",
+  eyebrow: "What I do",
+  title: "One connected system.",
   description:
-    "A great website needs to be built well and found easily. I handle both, so you don’t need two different people.",
-  pillars: [
+    "Your website, rankings, ads and follow-ups, built to work together by one person who knows how every piece connects.",
+  items: [
     {
-      number: "01",
-      name: "Build",
-      tagline: "Fast, clean websites that are easy to manage.",
-      items: [
-        "Custom WordPress websites",
-        "Next.js websites & web apps",
-        "Figma to pixel-perfect code",
-        "Speed & Core Web Vitals optimization",
-      ],
+      visual: "website",
+      name: "Website design & build",
+      tagline: "Fast websites that make contacting you the obvious next step.",
+      points: ["Next.js, WordPress & Shopify", "Figma to pixel-perfect code", "Speed & Core Web Vitals"],
     },
     {
-      number: "02",
-      name: "Rank",
-      tagline: "SEO that gets the right people to your site.",
-      items: [
-        "Technical SEO audits & fixes",
-        "On-page SEO & content structure",
-        "Local SEO",
-        "Google Business Profile setup & optimization",
-      ],
+      visual: "seo",
+      name: "SEO & local ranking",
+      tagline: "Show up first when customers search for what you do.",
+      points: ["Technical & on-page SEO", "Google Business Profile & Maps", "Content and blogs that rank"],
+    },
+    {
+      visual: "ads",
+      name: "Google & Meta ads",
+      tagline: "Campaigns tracked all the way to the phone call.",
+      points: ["Search, display & social campaigns", "Landing pages built to convert", "Every lead tracked to its source"],
+    },
+    {
+      visual: "automation",
+      name: "Automations",
+      tagline: "Instant replies and follow-ups, so no lead goes cold.",
+      points: ["WhatsApp API instant replies", "Automatic follow-ups & reminders", "Claude AI for blogs & busywork"],
+    },
+    {
+      visual: "social",
+      name: "Social media management",
+      tagline: "Posts that keep your business in front of customers.",
+      points: ["Content calendar & scheduling", "Post design & captions", "Monthly performance check"],
+    },
+    {
+      visual: "analytics",
+      name: "Tracking & analytics",
+      tagline: "See which calls, forms and sales came from where.",
+      points: ["GA4 & Google Tag Manager", "Call, form & conversion tracking", "Plain-English monthly report"],
+    },
+  ],
+};
+
+/* ------------------------------------------------------------------ */
+/* Lead journey: how the services connect                              */
+/* ------------------------------------------------------------------ */
+export const journey = {
+  eyebrow: "How it connects",
+  title: "From a Google search to a new customer.",
+  description: "Follow the dot. It's one customer, and every stop is something I set up for you.",
+  stops: [
+    { label: "Searches on Google", service: "SEO & local" },
+    { label: "Clicks your ad", service: "Google & Meta ads" },
+    { label: "Lands on your website", service: "Website" },
+    { label: "Gets an instant reply", service: "Automation" },
+    { label: "Becomes a customer", service: "Tracked in analytics" },
+  ],
+};
+
+/* ------------------------------------------------------------------ */
+/* Process: the first 90 days after hiring                             */
+/* ------------------------------------------------------------------ */
+export const roadmap = {
+  eyebrow: "How I work",
+  title: "My first 90 days on your team.",
+  description: "One focus at a time, done properly. Here's what happens after you hire me.",
+  steps: [
+    {
+      when: "Month 1",
+      name: "Build & fix",
+      text: "Audit your website, fix speed and design, and set up tracking for every call and form.",
+    },
+    {
+      when: "Month 2",
+      name: "Get found",
+      text: "SEO and Google Business Profile, so customers find you on Google Search and Maps.",
+    },
+    {
+      when: "Month 3",
+      name: "Grow",
+      text: "Launch Google and Meta ads, and automate instant replies and follow-ups on WhatsApp.",
+    },
+    {
+      when: "Every month",
+      name: "Report & improve",
+      text: "A short plain-English report: visitors, calls, leads, and what changes next.",
     },
   ],
 };
@@ -198,6 +254,80 @@ export const work = {
 };
 
 /* ------------------------------------------------------------------ */
+/* Proof: screenshots and numbers for ads, SEO, automation, etc.       */
+/* Leave `image` empty to show a placeholder box.                      */
+/* When you have a screenshot: put it in /public/proof as WebP and     */
+/* set image: "/proof/your-file.webp", then fill title and result.     */
+/* ------------------------------------------------------------------ */
+export const proof = {
+  eyebrow: "Results",
+  title: "Proof, not promises.",
+  description: "Real screenshots and numbers from campaigns, rankings, automations and dashboards I've worked on.",
+  placeholderNote: "Screenshot coming soon",
+  items: [
+    {
+      service: "Google & Meta ads",
+      title: "[Campaign or client name]",
+      result: "[Result: e.g. X leads at $Y per lead in Z weeks]",
+      image: "",
+      imageAlt: "",
+      hint: "Screenshot of Google Ads or Meta Ads results",
+    },
+    {
+      service: "SEO & local ranking",
+      title: "[Business name]",
+      result: "[Result: e.g. Top 3 on Google Maps for 'keyword']",
+      image: "",
+      imageAlt: "",
+      hint: "Screenshot of Search Console or a Maps ranking",
+    },
+    {
+      service: "WhatsApp automation",
+      title: "[Automation name]",
+      result: "[Result: e.g. Every lead answered in under 1 minute, 24/7]",
+      image: "",
+      imageAlt: "",
+      hint: "Screenshot of the WhatsApp auto-reply or the flow",
+    },
+    {
+      service: "Tracking & analytics",
+      title: "[Client or dashboard name]",
+      result: "[Result: e.g. Every call and form tracked to its source]",
+      image: "",
+      imageAlt: "",
+      hint: "Screenshot of a GA4 or call-tracking dashboard",
+    },
+    {
+      service: "Social media",
+      title: "[Page or brand name]",
+      result: "[Result: e.g. Reach or followers up X% in Y months]",
+      image: "",
+      imageAlt: "",
+      hint: "Screenshot of a page you manage",
+    },
+  ],
+};
+
+/* ------------------------------------------------------------------ */
+/* About                                                               */
+/* ------------------------------------------------------------------ */
+export const about = {
+  eyebrow: "About",
+  title: "Developer brain, marketer’s eye.",
+  intro: [
+    "I’m Surendra, a web & growth developer. I build websites with Next.js, WordPress and Shopify, and then make them earn: SEO, ads, automation and tracking.",
+    "Most businesses hire one person for the website, another for SEO and a third for ads, and nothing connects. I handle all of it, one focus at a time, with AI tools like Claude helping me deliver faster.",
+    "I’m based in Delhi, India, and work remotely with clients abroad. Outside work I enjoy playing games and spending time with my dog, and right now I’m learning agentic AI and video editing with Claude.",
+  ],
+  // `value` is the number that counts up; `suffix` is added after it.
+  stats: [
+    { value: 4, suffix: "+", label: "Years of experience" },
+    { value: 130, suffix: "+", label: "Websites delivered" },
+    { value: 20, suffix: "+", label: "Happy clients" },
+  ],
+};
+
+/* ------------------------------------------------------------------ */
 /* Experience                                                          */
 /* ------------------------------------------------------------------ */
 export const experience = {
@@ -229,12 +359,87 @@ export const experience = {
 };
 
 /* ------------------------------------------------------------------ */
+/* Ways to hire (no prices - every option leads to a conversation)     */
+/* `message` is pre-filled in WhatsApp when someone taps the button.   */
+/* ------------------------------------------------------------------ */
+export const hire = {
+  eyebrow: "Ways to hire me",
+  title: "Hire me the way that suits you.",
+  description:
+    "No packages or price lists. Tell me what your business needs and we'll agree on what works. Fully remote, with flexible hours for US, UK and Australian time zones.",
+  options: [
+    {
+      name: "Full-time remote",
+      badge: "Preferred",
+      for: "For businesses that want their own web & growth person.",
+      points: [
+        "Joins your team like any employee",
+        "Website, SEO, ads, automation and reporting",
+        "One owner for your whole online growth",
+      ],
+      cta: "Discuss a full-time role",
+      message: "Hi Surendra, I'd like to discuss a full-time remote role with you.",
+    },
+    {
+      name: "Monthly / part-time",
+      badge: "",
+      for: "For businesses that need steady help, not a full-time hire.",
+      points: ["A set number of hours every month", "Pick the services you need", "Monthly report on results"],
+      cta: "Discuss monthly work",
+      message: "Hi Surendra, I'd like to discuss monthly or part-time work with you.",
+    },
+    {
+      name: "One project",
+      badge: "",
+      for: "For one clear job with a start and an end.",
+      points: ["A new website or a redesign", "SEO or Google Business Profile setup", "An automation or tracking setup"],
+      cta: "Discuss a project",
+      message: "Hi Surendra, I have a project I'd like to discuss with you.",
+    },
+  ],
+};
+
+/* ------------------------------------------------------------------ */
+/* FAQ (also added to Google as FAQ structured data)                   */
+/* ------------------------------------------------------------------ */
+export const faq = {
+  eyebrow: "FAQ",
+  title: "Questions people ask.",
+  items: [
+    {
+      q: "What exactly can you handle?",
+      a: "Your website (design and build), SEO and Google Business Profile, Google and Meta ads, WhatsApp automations, social media and tracking. It works as one system, so every part supports the others.",
+    },
+    {
+      q: "Do you work full-time or freelance?",
+      a: "Both, and always remotely. I'm open to full-time remote roles, monthly part-time work, or a single project.",
+    },
+    {
+      q: "Can you work with my existing website?",
+      a: "Yes. I can improve, speed up and redesign what you already have on WordPress, Shopify or a custom build, or rebuild it in Next.js if that makes more sense.",
+    },
+    {
+      q: "Which time zones do you work with?",
+      a: "I work with clients in the US, Canada, the UK and Australia, and keep flexible hours so we overlap for calls and quick replies.",
+    },
+    {
+      q: "How do you use AI?",
+      a: "I use Claude to speed up writing, research, blog content and repetitive tasks, and the WhatsApp API for instant replies. You get faster delivery and lower costs, and I still check everything myself.",
+    },
+    {
+      q: "How do we get started?",
+      a: "Send me a message on WhatsApp or email, or book a call. Tell me about your business and goals, and I'll come back with a clear plan.",
+    },
+  ],
+};
+
+/* ------------------------------------------------------------------ */
 /* Contact                                                             */
 /* ------------------------------------------------------------------ */
 export const contact = {
   eyebrow: "Contact",
-  title: "Let’s build something that ranks.",
-  text: "Hiring for a developer role, or need a website that actually brings in customers? Message me on WhatsApp, send an email or book a quick call.",
+  title: "Let’s grow your business.",
+  text: "Hiring a remote web & growth developer, or need someone to handle your website, SEO and ads? Message me on WhatsApp, send an email or book a quick call.",
   whatsappCta: "WhatsApp me",
   emailCta: "Email me",
   callCta: "Book a call",
@@ -244,5 +449,5 @@ export const contact = {
 /* Footer                                                              */
 /* ------------------------------------------------------------------ */
 export const footer = {
-  tagline: "Fast websites that rank on Google.",
+  tagline: "Websites, SEO, ads & automation. One remote hire.",
 };

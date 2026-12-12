@@ -9,7 +9,7 @@ export default function Experience() {
 
         <ol className="relative space-y-8 border-l border-line pl-7 sm:pl-9">
           {experience.items.map((item, i) => (
-            <li key={item.role + item.company} className="relative">
+            <li key={item.role + item.company} className="relative" data-reveal>
               <span
                 aria-hidden
                 className={`absolute top-1.5 -left-[33px] size-2.5 rounded-full ring-4 ring-bg sm:-left-[41px] ${

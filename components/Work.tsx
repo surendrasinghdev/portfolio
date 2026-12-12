@@ -25,7 +25,7 @@ export default function Work() {
 
         <ul className="mt-8 space-y-5 sm:mt-10">
           {work.projects.map((p, i) => (
-            <li key={p.name}>
+            <li key={p.name} data-reveal>
               <article className="group grid overflow-hidden rounded-3xl border border-line bg-surface transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-line-strong lg:grid-cols-[1.1fr_1fr]">
                 {/* Tinted panel with a dot grid, and the screenshot inside a Mac-style browser window */}
                 <div

@@ -6,7 +6,7 @@ export default function Contact() {
   return (
     <section id="contact" aria-labelledby="contact-title" className="py-12 sm:py-14 lg:py-18">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="relative overflow-hidden rounded-[2rem] border border-line bg-surface px-6 py-12 text-center sm:px-12 sm:py-16">
+        <div data-reveal className="relative overflow-hidden rounded-[2rem] border border-line bg-surface px-6 py-12 text-center sm:px-12 sm:py-16">
           <div
             aria-hidden
             className="pointer-events-none absolute -top-40 left-1/2 h-80 w-[36rem] max-w-full -translate-x-1/2 rounded-full bg-accent/10 blur-3xl"
