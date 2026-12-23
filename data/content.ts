@@ -260,6 +260,8 @@ export const work = {
 /* set image: "/proof/your-file.webp", then fill title and result.     */
 /* ------------------------------------------------------------------ */
 export const proof = {
+  // Set to true to show this section on the site (add real results first).
+  show: false,
   eyebrow: "Results",
   title: "Proof, not promises.",
   description: "Real screenshots and numbers from campaigns, rankings, automations and dashboards I've worked on.",

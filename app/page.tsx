@@ -12,7 +12,7 @@ import Proof from "@/components/Proof";
 import Roadmap from "@/components/Roadmap";
 import Services from "@/components/Services";
 import Work from "@/components/Work";
-import { faq, links, services, site } from "@/data/content";
+import { faq, links, proof, services, site } from "@/data/content";
 
 // Skip links that are still [placeholders]
 const realLinks = [links.linkedin, links.github].filter((l) => !l.includes("["));
@@ -64,7 +64,7 @@ export default function Home() {
         <LeadJourney />
         <Roadmap />
         <Work />
-        <Proof />
+        {proof.show && <Proof />}
         <About />
         <Experience />
         <Hire />
